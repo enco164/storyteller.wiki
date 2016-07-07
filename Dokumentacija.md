@@ -4,11 +4,11 @@ Aplikacija za praćenje dečijih narativa
 [Matematički Fakultet, Univerzitet u Beogradu](http://www.matf.bg.ac.rs/)  
 
 **Studenti:**
-+ Uroš Milenković
++ [Uroš Milenković](https://rs.linkedin.com/in/uroš-milenković-948aab83)
 + Milan Stojković
-+ Nikola Sojčić
-+ Nikola Grujić
-+ Darko Stošić
++ [Nikola Sojčić](https://rs.linkedin.com/in/nikola-sojcic-445922109)
++ [Nikola Grujić](https://rs.linkedin.com/in/nikola-grujic-735a7284)
++ [Darko Stošić](https://rs.linkedin.com/in/darko-stosic-a4497684)
 
 **Predmet:** Programiranje za Web  
 **Školska godina:** 2015/2016  
