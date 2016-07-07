@@ -1,4 +1,4 @@
+<h1>Storyteller</h1>
+Grupni studentski projekat
 
-### Grupni studentski projekat
-# Storyteller
-### Aplikacija za praćenje dečijih narativa
+Aplikacija za praćenje dečijih narativa
